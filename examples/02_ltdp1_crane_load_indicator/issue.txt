@@ -1,0 +1,7 @@
+On Thursday 9th October 2025, the derrick lay/lift vessel DLS4200 was set up at the HP-3 jacket location in the US Field to lift the HP-3 topside deck, as part of the EPC works for the Umm Shair Long Term Development Phase-1 Project. Lifting slings were connected to the HP-3 topside, the crane was in tieback mode with all sea fastening cut, and a Certificate of Approval had been issued by the Marine Warranty Surveyor for the lift.
+
+While lifting the HP-3 deck at a radius of 40m per the approved Lift Operation Plan, the expected hook load weight of HP-3 was 3426 MT, against a crane lifting capacity of 3600 MT. However, the crane's load indicator displayed a reading of 3600 MT during the lift. Although all legs appeared free from contact supports with clearances consistent with the design pattern, the team on board DLS4200 stopped the lifting operation due to the apparent hook load exceeding the approved lift drawing and Lift Operation Plan.
+
+The topside was subsequently secured on the cargo barge using pre-approved sea-fastening calculations, and the barge was moved to a shelter area.
+
+Investigate the root cause of the discrepancy between the expected hook load weight and the crane load indicator reading, and the factors that led to the lift being stopped, using the attached third-party inspection/verification reports as supporting evidence.

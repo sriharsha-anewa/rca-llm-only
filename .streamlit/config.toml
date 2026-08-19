@@ -1,0 +1,7 @@
+[server]
+# "poll" avoids Streamlit's default watcher walking every installed
+# package (including transformers, which triggers harmless but noisy
+# ModuleNotFoundError tracebacks for its optional torchvision-dependent
+# vision-model submodules - we only ever use sentence-transformers for
+# plain text embeddings, never those code paths).
+fileWatcherType = "poll"

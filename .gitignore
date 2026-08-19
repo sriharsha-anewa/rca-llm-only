@@ -1,0 +1,19 @@
+# Secrets - never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output
+output/
+*.docx
+!RCA_Report_Template.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
