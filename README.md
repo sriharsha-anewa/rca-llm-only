@@ -2,6 +2,8 @@
 
 Generates an in-depth Root Cause Analysis report from an issue description plus a folder of supporting documents. No precedent knowledge base — every fact in the output traces back to the issue and the documents you provide, and the LLM.
 
+Everything — the pipeline, the CLI, and the browser UI — lives in a single file, [rca_pipeline.py](rca_pipeline.py). There is no separate app file and no separate logic path: the UI calls the exact same functions the CLI does. Which mode runs depends only on how you launch the file (see "Usage" below).
+
 ## What it does
 
 1. Reads every supporting document (PDF, DOCX, XLSX, TXT, MD, CSV), tagging PDF text with real page numbers as it goes.
@@ -41,10 +43,10 @@ python rca_pipeline.py --issue-file issue.txt --docs path/to/support_docs --outp
 ## Usage — browser UI
 
 ```bash
-streamlit run app.py
+streamlit run rca_pipeline.py
 ```
 
-Upload the issue and documents in the browser, review the auto-suggested level, generate, preview, and download — every generated report is also saved automatically into `output/`.
+Running the same file this way (instead of `python rca_pipeline.py ...`) launches the Streamlit UI instead of the CLI — the script detects which mode it's running under automatically. Upload the issue and documents in the browser, review the auto-suggested level, generate, preview, and download — every generated report is also saved automatically into `output/`.
 
 ## Try it with the bundled examples
 
